@@ -1,0 +1,36 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap");
+@import "tailwindcss";
+
+@font-face {
+  font-family: "FinkHeavy";
+  src: url("./assets/FinkHeavy.woff") format("woff");
+  font-display: swap;
+}
+
+:root {
+  --text: #3d332c;
+  --text-h: #3d332c;
+  --bg: #f4f0e4;
+  --border: #ebe1bd;
+  --code-bg: #fff5d7;
+  --accent: #569f4e;
+  --accent-bg: #ebe1bd;
+
+  letter-spacing: 0.18px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+#root {
+  width: 100%;
+  text-align: center;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+}
